@@ -10,14 +10,14 @@
 <meta property="og:image" content="img/hero.jpg">
 <!-- Photos: "A view of a mountain range covered in clouds" by Joshua Bayliss (https://unsplash.com/photos/_X6-2Iww5GA) and "A mountain with clouds" by Micha Sager (https://unsplash.com/photos/6bwk8NuclxE), both Unsplash License. Fonts: Cinzel + Jost via Google Fonts (OFL). Colours and mood matched to the owner's business card. Concept page prepared privately for Mountain Comfort. -->
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600&family=Fraunces:opsz,wght@9..144,400;9..144,500&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"HVACBusiness","name":"Mountain Comfort Climate Systems","description":"Heating, air conditioning and ventilation. Your air quality and comfort specialist.","telephone":"+1-303-598-1500","email":"mtcomfort1@gmail.com","areaServed":"Colorado Front Range"}</script>
 <style>
 :root{--ink:#14222f;--deep:#1d3347;--slate:#2f5170;--steel:#5f8aab;--mist:#dde8ef;--cloud:#f5f8fa;--line:#c9d8e3}
 *{box-sizing:border-box;margin:0}
 html{scroll-behavior:smooth}
 body{font-family:"Jost",system-ui,sans-serif;background:var(--cloud);color:var(--ink);line-height:1.6;font-size:18px;-webkit-text-size-adjust:100%}
-h1,h2,h3,.wm{font-family:"Cinzel",Georgia,serif;font-weight:600}
+.wm{font-family:"Cinzel",Georgia,serif;font-weight:600}h1,h2,h3{font-family:"Fraunces",Georgia,serif;font-weight:400;letter-spacing:-.02em}
 a{color:inherit}
 .wrap{max-width:1080px;margin:0 auto;padding:0 22px}
 .hero{position:relative;color:#fff;background:var(--deep) url(img/hero.jpg) center 55%/cover no-repeat;min-height:92vh;display:flex;flex-direction:column}
@@ -30,7 +30,7 @@ a{color:inherit}
 .hbody{margin:auto 0;padding:40px 0 60px;max-width:640px}
 .eyebrow{font-weight:500;letter-spacing:.28em;text-transform:uppercase;font-size:13px;color:var(--steel)}
 .hero .eyebrow{color:#cfe0ec}
-h1{font-size:clamp(34px,8vw,60px);line-height:1.12;margin:12px 0 18px;letter-spacing:.04em}
+h1{font-size:clamp(40px,10vw,84px);line-height:1.03;margin:14px 0 20px;letter-spacing:-.03em}
 .lede{font-size:20px;max-width:30em;margin-bottom:28px;color:#eaf1f6}
 .ctas{display:flex;flex-wrap:wrap;gap:12px}
 .btn{display:inline-flex;align-items:center;justify-content:center;font:500 18px "Jost",sans-serif;letter-spacing:.06em;padding:16px 26px;border-radius:2px;text-decoration:none;border:1px solid #fff;cursor:pointer;min-height:56px}
@@ -40,16 +40,16 @@ h1{font-size:clamp(34px,8vw,60px);line-height:1.12;margin:12px 0 18px;letter-spa
 .btn.ghost:hover{background:rgba(255,255,255,.14)}
 .hero .ctas .btn{flex:1 1 210px}
 section{padding:72px 0}
-h2{font-size:clamp(26px,5.6vw,40px);line-height:1.2;margin:10px 0 14px;color:var(--deep);letter-spacing:.04em}
+h2{font-size:clamp(32px,7vw,56px);line-height:1.08;margin:10px 0 16px;color:var(--deep)}
 .sec-sub{max-width:36em;margin-bottom:34px;color:#33485a}
 .glance{background:var(--deep);color:#fff;padding:0}
 .glance ul{list-style:none;padding:0;display:grid;grid-template-columns:1fr 1fr}
-.glance li{padding:22px 14px;text-align:center;font:600 15px Cinzel,serif;letter-spacing:.12em;text-transform:uppercase;border-bottom:1px solid #35516a}
+.glance li{padding:24px 14px;text-align:center;font:500 22px Fraunces,serif;border-bottom:1px solid #35516a}
 .glance li small{display:block;font:400 14px Jost,sans-serif;letter-spacing:.03em;text-transform:none;opacity:.8;margin-top:4px}
 .svc{background:var(--cloud)}
 .tiles{display:grid;gap:16px}
 .tile{background:#fff;border:1px solid var(--line);border-top:4px solid var(--steel);padding:26px 24px}
-.tile h3{font-size:21px;color:var(--deep);margin-bottom:8px;letter-spacing:.05em}
+.tile h3{font-size:26px;color:var(--deep);margin-bottom:8px;font-weight:500}
 .tile p{color:#33485a;margin-bottom:12px}
 .tile ul{padding-left:20px;color:var(--ink);font-size:16px}
 .tile li{margin:3px 0}
@@ -63,10 +63,10 @@ h2{font-size:clamp(26px,5.6vw,40px);line-height:1.2;margin:10px 0 14px;color:var
 .area h2{color:#fff}.area .eyebrow{color:#cfe0ec}
 .area p{max-width:34em;margin:0 auto}
 .how{background:var(--cloud)}
-.how ol{list-style:none;padding:0;display:grid;gap:14px;counter-reset:s}
+.how .sec-sub:empty{display:none}.faq .sec-sub:empty{display:none}.how ol{list-style:none;padding:0;display:grid;gap:14px;counter-reset:s}
 .how li{counter-increment:s;background:#fff;border:1px solid var(--line);padding:22px 22px 22px 78px;position:relative}
-.how li:before{content:counter(s);position:absolute;left:20px;top:18px;width:42px;height:42px;border:1px solid var(--steel);color:var(--slate);font:600 20px Cinzel,serif;display:grid;place-items:center;border-radius:50%}
-.how b{display:block;font:600 18px Cinzel,serif;color:var(--deep);letter-spacing:.04em;margin-bottom:2px}
+.how li:before{content:counter(s);position:absolute;left:20px;top:18px;width:42px;height:42px;border:1px solid var(--steel);color:var(--slate);font:500 22px Fraunces,serif;display:grid;place-items:center;border-radius:50%}
+.how b{display:block;font:500 22px Fraunces,serif;color:var(--deep);margin-bottom:2px}
 .faq{background:var(--mist)}
 details{background:#fff;border:1px solid var(--line);margin-bottom:10px;max-width:760px}
 summary{cursor:pointer;padding:18px 20px;font-weight:500;list-style:none;display:flex;justify-content:space-between;gap:12px;min-height:56px;align-items:center}
@@ -92,7 +92,7 @@ form .btn.fill:hover{background:var(--deep)}
 .sent .btn.ghost{color:var(--slate)}
 .note{font-size:13px;color:#4c6173}
 .bside .card{background:var(--deep);color:#fff;padding:26px;margin-bottom:14px}
-.bside .big{font:600 clamp(26px,6vw,34px) Cinzel,serif;color:#fff;text-decoration:none;display:block;margin:8px 0;letter-spacing:.05em}
+.bside .big{font:500 clamp(30px,7vw,40px) Fraunces,serif;color:#fff;text-decoration:none;display:block;margin:8px 0}
 .bside .eyebrow{color:#a9c4d9}
 footer{background:var(--ink);color:#d6e2ea;padding:44px 0 100px;text-align:center}
 footer .wm{display:block;margin-bottom:14px}
@@ -100,55 +100,55 @@ footer a{color:#fff}
 .fine{font-size:13px;opacity:.7;margin-top:18px}
 .sticky{position:fixed;left:0;right:0;bottom:0;z-index:20;display:flex;gap:8px;padding:10px;background:var(--deep);border-top:1px solid var(--steel)}
 .sticky .btn{flex:1;padding:12px;min-height:50px;font-size:16px}
-@media(min-width:720px){.tiles{grid-template-columns:1fr 1fr}.glance ul{grid-template-columns:repeat(4,1fr)}.glance li{border-bottom:0;border-right:1px solid #35516a}.airgrid{grid-template-columns:1fr 1fr}.how ol{grid-template-columns:repeat(3,1fr)}.how li{padding:78px 22px 22px}.r2{grid-template-columns:1fr 1fr}.sticky{display:none}footer{padding-bottom:44px}.bgrid{grid-template-columns:1.4fr 1fr;align-items:start}.hero{min-height:88vh}}
+.faqgrid{display:grid;gap:20px}
+@media(min-width:720px){.faqgrid{grid-template-columns:1fr 1.4fr;gap:50px}.faqgrid details{max-width:none}.tiles{grid-template-columns:1fr 1fr}.glance ul{grid-template-columns:repeat(4,1fr)}.glance li{border-bottom:0;border-right:1px solid #35516a}.airgrid{grid-template-columns:1fr 1fr}.how ol{grid-template-columns:repeat(3,1fr)}.how li{padding:78px 22px 22px}.r2{grid-template-columns:1fr 1fr}.sticky{display:none}footer{padding-bottom:44px}.bgrid{grid-template-columns:1.4fr 1fr;align-items:start}.hero{min-height:88vh}}
 </style></head><body>
 <header class="hero" id="top"><div class="wrap">
 <div class="top"><a class="wm" href="#top" aria-label="Mountain Comfort Climate Systems home">Mountain Comfort<small>Climate Systems</small></a><a class="topcall" href="tel:+13035981500">303-598-1500</a></div>
 <div class="hbody">
 <p class="eyebrow">Heating &middot; Air Conditioning &middot; Ventilation</p>
-<h1>Your air quality and comfort specialist.</h1>
-<p class="lede">Heating, cooling and ventilation for Colorado Front Range homes. Call or text Jim Young for a straight answer.</p>
+<h1>Warm by January. Cool by July. One call to Jim.</h1>
+<p class="lede">Mountain Comfort is your air quality and comfort specialist: heating, air conditioning and ventilation for Colorado Front Range homes. Call or text Jim Young for a straight answer.</p>
 <div class="ctas"><a class="btn fill" href="tel:+13035981500">Call 303-598-1500</a><a class="btn ghost" href="#book">Request service</a></div>
 </div></div></header>
 
 <section class="glance" aria-label="At a glance"><div class="wrap"><ul><li>Heating<small>Furnaces and boilers</small></li><li>Air conditioning<small>Cooling that keeps up</small></li><li>Ventilation<small>Fresh, clean air</small></li><li>Maintenance<small>Ready before the season</small></li></ul></div></section>
 
 <section class="svc" id="services"><div class="wrap">
-<p class="eyebrow">Services</p><h2>Comfort in every season</h2>
+<p class="eyebrow">Services</p><h2>Comfort in every season.</h2>
 <p class="sec-sub">From a cold house in January to a warm one in July, one call covers heating, cooling and the air you breathe in between.</p>
 <div class="tiles">
-<div class="tile"><h3>Heating</h3><p>No heat or weak heat? We find the cause and explain it plainly before any work starts.</p><ul><li>Furnace repair and troubleshooting</li><li>Furnace installation and replacement</li><li>Seasonal heating check</li></ul></div>
+<div class="tile"><h3>Heating</h3><p>No heat or weak heat? We'll find the cause and explain it plainly before any work starts.</p><ul><li>Furnace repair and troubleshooting</li><li>Furnace installation and replacement</li><li>Seasonal heating check</li></ul></div>
 <div class="tile"><h3>Air conditioning</h3><p>Stay cool when the Front Range heats up, with a system that is ready before you need it.</p><ul><li>AC repair and troubleshooting</li><li>AC installation and replacement</li><li>Pre-summer system check</li></ul></div>
-<div class="tile"><h3>Ventilation and air quality</h3><p>Good air is part of comfort. We look at how your home breathes, not only how it is heated.</p><ul><li>Ventilation assessment and improvements</li><li>Filtration and air quality options</li><li>Humidity and airflow concerns</li></ul></div>
+<div class="tile"><h3>Ventilation and air quality</h3><p>Good air is part of comfort. We look at how your home breathes, not only how it's heated.</p><ul><li>Ventilation assessment and improvements</li><li>Filtration and air quality options</li><li>Humidity and airflow concerns</li></ul></div>
 <div class="tile"><h3>Maintenance plans</h3><p>A scheduled check twice a year keeps small problems small and your system running well.</p><ul><li>Spring cooling and fall heating visits</li><li>Filter and airflow checks</li><li>Ask Jim which plan fits your home</li></ul></div>
 </div></div></section>
 
 <section class="air" id="air"><div class="wrap airgrid">
 <div><p class="eyebrow">Air quality</p><h2>Comfort you can breathe</h2><p>Temperature is only half of comfort. Stale, dry or dusty air shows up as stuffy rooms, uneven temperatures and sleepless nights. Jim looks at the whole system: heating, cooling and ventilation working together.</p></div>
-<ul><li><b>Uneven rooms?</b> We check airflow and ductwork before recommending equipment.</li><li><b>Stuffy or dry air?</b> Ventilation and humidity options that suit your home.</li><li><b>Not sure what you need?</b> Start with a call. No pressure, no jargon.</li></ul>
+<ul><li><b>Uneven rooms?</b> We'll check airflow and ductwork before recommending equipment.</li><li><b>Stuffy or dry air?</b> Ventilation and humidity options that suit your home.</li><li><b>Not sure what you need?</b> Start with a call. No pressure, no jargon.</li></ul>
 </div></section>
 
 <section class="area" id="area"><div class="wrap">
 <p class="eyebrow">Service area</p><h2>Colorado Front Range</h2>
-<p>Serving homes along the Front Range. Not sure if you are in range? Call or text with your town and we will tell you.</p>
+<p>Serving homes along the Front Range. Not sure if you're in range? Call or text your town and we'll tell you straight.</p>
 </div></section>
 
 <section class="how" id="how"><div class="wrap">
 <p class="eyebrow">How it works</p><h2>From first call to a comfortable home</h2><p class="sec-sub"></p>
 <ol>
-<li><b>Tell us what is going on</b>Use the short form, or just call or text. Nothing to sign up for.</li>
+<li><b>Tell us what's going on</b>Use the short form, or just call or text. There's nothing to sign up for.</li>
 <li><b>We confirm a time</b>Jim calls or texts to set a day and window that works for you.</li>
 <li><b>We explain, then fix</b>You hear the problem and the options in plain language before work begins.</li>
 </ol></div></section>
 
-<section class="faq" id="faq"><div class="wrap">
-<p class="eyebrow">Questions</p><h2>Good to know</h2><p class="sec-sub"></p>
-<details><summary>What do you work on?</summary><p>Heating, air conditioning and ventilation for homes, including repairs, replacements, air quality improvements and maintenance plans.</p></details>
+<section class="faq" id="faq"><div class="wrap faqgrid"><div><p class="eyebrow">Questions</p><h2>Good to know</h2><p class="sec-sub">Short answers. For anything else, call or text Jim.</p></div><div>
+<details open><summary>What do you work on?</summary><p>Heating, air conditioning and ventilation for homes, including repairs, replacements, air quality improvements and maintenance plans.</p></details>
 <details><summary>How do I book?</summary><p>Call or text 303-598-1500, or fill in the request form on this page. The form builds a text message you send to Jim yourself.</p></details>
-<details><summary>Where do you work?</summary><p>The Colorado Front Range. If you are unsure, call or text your town and we will confirm.</p></details>
-<details><summary>What if I do not know what is wrong?</summary><p>Choose "Not sure, need a diagnosis" on the form, or just call. Describing what you see and hear is enough to get started.</p></details>
+<details><summary>Where do you work?</summary><p>The Colorado Front Range. If you're unsure, call or text your town and we'll confirm.</p></details>
+<details><summary>What if I don't know what's wrong?</summary><p>Choose "Not sure, need a diagnosis" on the form, or just call. Telling us what you see and hear is enough to get started.</p></details>
 <details><summary>Do you offer maintenance plans?</summary><p>Yes. Ask Jim which schedule fits your home and equipment.</p></details>
-</div></section>
+</div></div></section>
 
 <section class="book" id="book"><div class="wrap">
 <p class="eyebrow">Request service</p><h2>Tell us what you need</h2>
@@ -170,7 +170,7 @@ footer a{color:#fff}
 <pre id="sum"></pre>
 <p>Tap to send it to Jim, or call.</p>
 <div class="ctas" style="margin-top:14px"><a class="btn fill" id="sms" href="#">Text this to Jim</a><a class="btn ghost" id="mail" href="#">Email this to Jim</a><a class="btn ghost" href="tel:+13035981500">Call 303-598-1500</a></div></div>
-</div><aside class="bside"><div class="card"><p class="eyebrow">Call or text</p><a class="big" href="tel:+13035981500">303-598-1500</a><p>Jim Young</p></div><div class="card"><p class="eyebrow">Email</p><a class="big" style="font-size:20px;letter-spacing:.02em;word-break:break-all" href="mailto:mtcomfort1@gmail.com">mtcomfort1@gmail.com</a></div></aside></div></div></section>
+</div><aside class="bside"><div class="card"><p class="eyebrow">Call or text</p><a class="big" href="tel:+13035981500">303-598-1500</a><p>Jim Young</p></div><div class="card"><p class="eyebrow">Email</p><a class="big" style="font-size:22px;word-break:break-all" href="mailto:mtcomfort1@gmail.com">mtcomfort1@gmail.com</a></div></aside></div></div></section>
 
 <footer><div class="wrap"><span class="wm">Mountain Comfort<small>Climate Systems</small></span>
 <p>Heating &middot; Air Conditioning &middot; Ventilation<br>Colorado Front Range<br>Jim Young &middot; <a href="tel:+13035981500">303-598-1500</a> &middot; <a href="mailto:mtcomfort1@gmail.com">mtcomfort1@gmail.com</a></p>
