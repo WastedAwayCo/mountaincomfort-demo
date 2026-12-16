@@ -102,21 +102,32 @@ footer a{color:#fff}
 .sticky .btn{flex:1;padding:12px;min-height:50px;font-size:16px}
 .faqgrid{display:grid;gap:20px}
 @media(min-width:720px){.faqgrid{grid-template-columns:1fr 1.4fr;gap:50px}.faqgrid details{max-width:none}.tiles{grid-template-columns:1fr 1fr}.glance ul{grid-template-columns:repeat(4,1fr)}.glance li{border-bottom:0;border-right:1px solid #35516a}.airgrid{grid-template-columns:1fr 1fr}.how ol{grid-template-columns:repeat(3,1fr)}.how li{padding:78px 22px 22px}.r2{grid-template-columns:1fr 1fr}.sticky{display:none}footer{padding-bottom:44px}.bgrid{grid-template-columns:1.4fr 1fr;align-items:start}.hero{min-height:88vh}}
+.chip{display:inline-block;font:500 13px Jost,sans-serif;letter-spacing:.04em;color:#4c6173;border:1px dashed #7f9bb0;padding:6px 12px;background:rgba(255,255,255,.5)}
+.proof{background:var(--mist);padding:36px 0;border-bottom:1px solid var(--line)}.proof ul{list-style:none;padding:0;display:grid;gap:14px;grid-template-columns:1fr 1fr}.proof li{display:grid;gap:8px;justify-items:start}.proof b{font:500 19px Fraunces,serif;color:var(--deep)}
+.towns{margin-top:22px}.area .chip{color:#fff;border-color:rgba(255,255,255,.6);background:rgba(255,255,255,.08)}
+.revs{background:var(--cloud);padding-bottom:20px}.rgrid{display:grid;gap:12px}.rgrid .chip{padding:36px 18px;text-align:center}
+.sticky{transform:translateY(120%);transition:transform .25s}.sticky.on{transform:none}
+@media(min-width:720px){.proof ul{grid-template-columns:repeat(4,1fr)}.rgrid{grid-template-columns:repeat(3,1fr)}}
 </style></head><body>
 <header class="hero" id="top"><div class="wrap">
 <div class="top"><a class="wm" href="#top" aria-label="Mountain Comfort Climate Systems home">Mountain Comfort<small>Climate Systems</small></a><a class="topcall" href="tel:+13035981500">303-598-1500</a></div>
 <div class="hbody">
 <p class="eyebrow">Heating &middot; Air Conditioning &middot; Ventilation</p>
-<h1>Warm by January. Cool by July. One call to Jim.</h1>
-<p class="lede">Mountain Comfort is your air quality and comfort specialist: heating, air conditioning and ventilation for Colorado Front Range homes. Call or text Jim Young for a straight answer.</p>
+<h1>Warm by January.<br>Cool by July.<br>One call to Jim.</h1>
+<p class="lede">Furnace, AC and air quality work for Front Range homes. Call or text Jim Young for a straight answer.</p>
 <div class="ctas"><a class="btn fill" href="tel:+13035981500">Call 303-598-1500</a><a class="btn ghost" href="#book">Request service</a></div>
 </div></div></header>
 
 <section class="glance" aria-label="At a glance"><div class="wrap"><ul><li>Heating<small>Furnaces and boilers</small></li><li>Air conditioning<small>Cooling that keeps up</small></li><li>Ventilation<small>Fresh, clean air</small></li><li>Maintenance<small>Ready before the season</small></li></ul></div></section>
 
+<section class="proof" aria-label="Details to confirm"><div class="wrap"><ul>
+<li><span class="chip">Jim to confirm</span><b>Years serving the Front Range</b></li>
+<li><span class="chip">Jim to confirm</span><b>Licensed and insured</b></li>
+<li><span class="chip">Jim to confirm</span><b>Brands we service</b></li>
+<li><span class="chip">Jim to confirm</span><b>Google rating and reviews</b></li></ul></div></section>
 <section class="svc" id="services"><div class="wrap">
 <p class="eyebrow">Services</p><h2>Comfort in every season.</h2>
-<p class="sec-sub">From a cold house in January to a warm one in July, one call covers heating, cooling and the air you breathe in between.</p>
+<p class="sec-sub">From a cold house in January to a hot upstairs in July, one call covers heating, cooling and the air you breathe in between.</p>
 <div class="tiles">
 <div class="tile"><h3>Heating</h3><p>No heat or weak heat? We'll find the cause and explain it plainly before any work starts.</p><ul><li>Furnace repair and troubleshooting</li><li>Furnace installation and replacement</li><li>Seasonal heating check</li></ul></div>
 <div class="tile"><h3>Air conditioning</h3><p>Stay cool when the Front Range heats up, with a system that is ready before you need it.</p><ul><li>AC repair and troubleshooting</li><li>AC installation and replacement</li><li>Pre-summer system check</li></ul></div>
@@ -132,6 +143,7 @@ footer a{color:#fff}
 <section class="area" id="area"><div class="wrap">
 <p class="eyebrow">Service area</p><h2>Colorado Front Range</h2>
 <p>Serving homes along the Front Range. Not sure if you're in range? Call or text your town and we'll tell you straight.</p>
+<div class="towns"><p class="chip">Jim to confirm: list of towns served</p></div>
 </div></section>
 
 <section class="how" id="how"><div class="wrap">
@@ -150,6 +162,7 @@ footer a{color:#fff}
 <details><summary>Do you offer maintenance plans?</summary><p>Yes. Ask Jim which schedule fits your home and equipment.</p></details>
 </div></div></section>
 
+<section class="revs"><div class="wrap"><p class="eyebrow">Reviews</p><h2>What neighbors say.</h2><div class="rgrid"><p class="chip">Placeholder: real customer review goes here</p><p class="chip">Placeholder: real customer review goes here</p><p class="chip">Placeholder: real customer review goes here</p></div></div></section>
 <section class="book" id="book"><div class="wrap">
 <p class="eyebrow">Request service</p><h2>Tell us what you need</h2>
 <p class="sec-sub">Call or text today, or send this and Jim will get back to you.</p>
@@ -163,8 +176,8 @@ footer a{color:#fff}
 <label><span>Preferred day</span><input name="day" type="date"></label></div>
 <label><span>Anything else Jim should know?</span><textarea name="msg" rows="3"></textarea></label>
 <p class="err" id="err">Please add your name, phone, town and the service you need.</p>
-<button class="btn fill" type="submit">Prepare my request</button>
-<p class="note">Demo page: this builds a text or email draft for you to send. Nothing is submitted from this page.</p>
+<button class="btn fill" type="submit">Send to Jim</button>
+<p class="chip">Demo: opens a text or email draft to send yourself. Nothing is submitted from this page.</p>
 </form>
 <div class="sent" id="sent" role="status" tabindex="-1"><h3 style="font-size:24px;color:var(--deep)">Your request is ready</h3>
 <pre id="sum"></pre>
@@ -179,6 +192,7 @@ footer a{color:#fff}
 <div class="sticky"><a class="btn fill" href="tel:+13035981500">Call or text</a><a class="btn ghost" href="#book">Request service</a></div>
 
 <script>
+var sk=document.querySelector(".sticky"),hc=document.querySelector(".hero .ctas");function tg(){sk.classList.toggle("on",hc.getBoundingClientRect().bottom<0)}addEventListener("scroll",tg,{passive:true});tg();
 document.getElementById("f").addEventListener("submit",function(e){e.preventDefault();var f=e.target,v=function(n){return(f.elements[n].value||"").trim()};
 if(v("website"))return;
 if(!v("name")||!v("phone")||!v("area")||!v("issue")){document.getElementById("err").style.display="block";return}
