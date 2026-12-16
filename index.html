@@ -44,7 +44,7 @@ h2{font-size:clamp(32px,7vw,56px);line-height:1.08;margin:10px 0 16px;color:var(
 .sec-sub{max-width:36em;margin-bottom:34px;color:#33485a}
 .glance{background:var(--deep);color:#fff;padding:0}
 .glance ul{list-style:none;padding:0;display:grid;grid-template-columns:1fr 1fr}
-.glance li{padding:24px 14px;text-align:center;font:500 22px Fraunces,serif;border-bottom:1px solid #35516a}
+.glance li{padding:18px 10px;text-align:center;font:500 18px Fraunces,serif;overflow-wrap:anywhere;border-bottom:1px solid #35516a}
 .glance li small{display:block;font:400 14px Jost,sans-serif;letter-spacing:.03em;text-transform:none;opacity:.8;margin-top:4px}
 .svc{background:var(--cloud)}
 .tiles{display:grid;gap:16px}
@@ -98,7 +98,7 @@ footer{background:var(--ink);color:#d6e2ea;padding:44px 0 100px;text-align:cente
 footer .wm{display:block;margin-bottom:14px}
 footer a{color:#fff}
 .fine{font-size:13px;opacity:.7;margin-top:18px}
-.sticky{position:fixed;left:0;right:0;bottom:0;z-index:20;display:flex;gap:8px;padding:10px;background:var(--deep);border-top:1px solid var(--steel)}
+.sticky{position:fixed;left:0;right:0;bottom:0;padding-bottom:max(10px,env(safe-area-inset-bottom));z-index:20;display:flex;gap:8px;padding:10px;background:var(--deep);border-top:1px solid var(--steel)}
 .sticky .btn{flex:1;padding:12px;min-height:50px;font-size:16px}
 .faqgrid{display:grid;gap:20px}
 @media(min-width:720px){.faqgrid{grid-template-columns:1fr 1.4fr;gap:50px}.faqgrid details{max-width:none}.tiles{grid-template-columns:1fr 1fr}.glance ul{grid-template-columns:repeat(4,1fr)}.glance li{border-bottom:0;border-right:1px solid #35516a}.airgrid{grid-template-columns:1fr 1fr}.how ol{grid-template-columns:repeat(3,1fr)}.how li{padding:78px 22px 22px}.r2{grid-template-columns:1fr 1fr}.sticky{display:none}footer{padding-bottom:44px}.bgrid{grid-template-columns:1.4fr 1fr;align-items:start}.hero{min-height:88vh}}
@@ -121,7 +121,7 @@ footer a{color:#fff}
 <section class="glance" aria-label="At a glance"><div class="wrap"><ul><li>Heating<small>Furnaces and boilers</small></li><li>Air conditioning<small>Cooling that keeps up</small></li><li>Ventilation<small>Fresh, clean air</small></li><li>Maintenance<small>Ready before the season</small></li></ul></div></section>
 
 <section class="svc" id="services"><div class="wrap">
-<p class="eyebrow">Services</p><h2>Comfort in every season.</h2>
+<p class="eyebrow">Services</p><h2>Comfort in every season</h2>
 <p class="sec-sub">From a cold house in January to a hot upstairs in July, one call covers heating, cooling and the air you breathe in between.</p>
 <div class="tiles">
 <div class="tile"><h3>Heating</h3><p>No heat or weak heat? We'll find the cause and explain it plainly before any work starts.</p><ul><li>Furnace repair and troubleshooting</li><li>Furnace installation and replacement</li><li>Seasonal heating check</li></ul></div>
